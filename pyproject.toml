@@ -3,16 +3,9 @@ name = "advent-of-code-2026"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-authors = [
-    { name = "Simon Ward-Jones", email = "simonwardjones@yahoo.co.uk" }
-]
+authors = [{ name = "Simon Ward-Jones", email = "simonwardjones@yahoo.co.uk" }]
 requires-python = ">=3.15"
-dependencies = [
-    "ruff>=0.17.6",
-]
-
-[project.scripts]
-advent-of-code-2026 = "advent_of_code_2026:main"
+dependencies = ["ruff>=0.17.6"]
 
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14.0"]
